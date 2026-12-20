@@ -61,3 +61,27 @@ export const DataManifestSchema = z.object({
 });
 
 export type DataManifest = z.infer<typeof DataManifestSchema>;
+
+export const AiSpecificVideoSchema = z.object({
+  videoId: z.string().regex(/^[\w-]{11}$/),
+  title: z.string().min(1),
+  channel: z.string(),
+  durationSec: z.number().int().positive().max(150 * 60),
+  duration: z.string().min(1),
+  views: z.number().nonnegative(),
+  publishedText: z.string().optional(),
+  publishedApprox: z.string().nullable().optional(),
+  link: z.string().min(1),
+}).passthrough();
+
+export const VideosByAiSchema = z.object({
+  updatedAt: z.string().min(1),
+  byAi: z.record(
+    z.string(),
+    z.object({
+      name: z.string().min(1),
+      kind: z.enum(["curated", "discovered"]),
+      videos: z.array(AiSpecificVideoSchema).max(3),
+    })
+  ),
+});

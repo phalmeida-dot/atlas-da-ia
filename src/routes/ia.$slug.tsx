@@ -207,7 +207,7 @@ function Page() {
         )}
 
         <div className="mt-6">
-          <YoutubeVideos query={`${item.name} ${item.company}`} />
+          <YoutubeVideos aiId={item.id} aiName={item.name} />
         </div>
       </div>
     </div>

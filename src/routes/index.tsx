@@ -64,7 +64,6 @@ const pillars = [
 const quickStarts = [
   { title: "Qual IA é ideal pra mim?", desc: "Responda 3 perguntas e descubra.", to: "/explorador", icon: Compass, cat: "cat-sky", emoji: "🧭" },
   { title: "Ver todas as IAs", desc: "Catálogo completo, em português.", to: "/catalogo", icon: Library, cat: "cat-emerald", emoji: "📚" },
-  { title: "Aprender do zero", desc: "Trilha guiada do básico ao avançado.", to: "/trilhas", icon: GraduationCap, cat: "cat-amber", emoji: "🎓" },
   { title: "História da IA", desc: "Linha do tempo de 1950 até hoje.", to: "/timeline", icon: Clock, cat: "cat-fuchsia", emoji: "⏳" },
 ] as const;
 
@@ -192,7 +191,7 @@ function Index() {
             <h2 className="font-display text-2xl font-semibold md:text-3xl"><T>Escolha um caminho — é simples</T></h2>
           </div>
         </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-4 lg:grid-cols-3" data-testid="home-comece-por-aqui">
           {quickStarts.map((q) => (
             <Link
               key={q.to}

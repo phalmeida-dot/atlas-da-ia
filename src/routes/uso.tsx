@@ -146,7 +146,7 @@ function Page() {
                           </ul>
                         </div>
                       )}
-                      {u.videoQuery && <YoutubeVideos query={u.videoQuery} />}
+                      {u.videoQuery && <YoutubeVideos query={u.videoQuery} aiNames={u.tools} />}
                     </div>
                   )}
                 </div>

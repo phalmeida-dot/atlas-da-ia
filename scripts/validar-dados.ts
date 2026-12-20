@@ -8,6 +8,7 @@ import {
   DiscoveredEventSchema,
   NewsPayloadSchema,
   SYNTHETIC_AI_PATTERN,
+  VideosByAiSchema,
 } from "../src/data/schema";
 
 const OUT_DIR = path.join(process.cwd(), "public/data");
@@ -33,4 +34,23 @@ if (syntheticLeaks.length > 0) {
 const events = z.array(DiscoveredEventSchema).parse(JSON.parse(fs.readFileSync(path.join(OUT_DIR, "discovered-events.json"), "utf8")));
 const news = NewsPayloadSchema.parse(JSON.parse(fs.readFileSync(path.join(OUT_DIR, "news.json"), "utf8")));
 
-console.log(`OK: manifest v${manifest.version} (${manifest.updatedAt}) | ${ais.length} AIs saneadas (0 sintéticas) | ${events.length} eventos | ${news.items.length} notícias.`);
+let videosPorIaInfo = "";
+const videosPorIaPath = path.join(OUT_DIR, "videos-por-ia.json");
+if (fs.existsSync(videosPorIaPath)) {
+  const vpi = VideosByAiSchema.parse(JSON.parse(fs.readFileSync(videosPorIaPath, "utf8")));
+  if (!manifest.files["videos-por-ia.json"]) throw new Error("manifest.json não lista videos-por-ia.json");
+  const curated = Object.entries(vpi.byAi).filter(([, e]) => e.kind === "curated");
+  const curatedMissing = curated.filter(([, e]) => e.videos.length === 0).map(([id]) => id);
+  if (curatedMissing.length > 0) throw new Error("IAs curadas sem vídeo específico: " + curatedMissing.join(", "));
+  for (const [id, e] of Object.entries(vpi.byAi)) {
+    const ids = new Set<string>();
+    for (const video of e.videos) {
+      if (ids.has(video.videoId)) throw new Error("Vídeo duplicado em " + id + ": " + video.videoId);
+      ids.add(video.videoId);
+    }
+  }
+  const discoveredWith = Object.values(vpi.byAi).filter((e) => e.kind === "discovered" && e.videos.length > 0).length;
+  videosPorIaInfo = " | vídeos por IA: " + curated.length + " curadas, " + discoveredWith + " descobertas com vídeos";
+}
+
+console.log(`OK: manifest v${manifest.version} (${manifest.updatedAt}) | ${ais.length} AIs saneadas (0 sintéticas) | ${events.length} eventos | ${news.items.length} notícias.${videosPorIaInfo}`);

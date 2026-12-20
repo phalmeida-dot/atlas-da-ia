@@ -298,7 +298,7 @@ function Page() {
                 {active.docsUrl && <a href={active.docsUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-md border border-border px-3 py-1.5 text-xs"><BookOpen className="h-3 w-3" /><T>Documentação</T></a>}
               </div>
               <div className="mt-5">
-                <YoutubeVideos query={`${active.name} ${active.company}`} />
+                <YoutubeVideos aiId={active.id} aiName={active.name} />
               </div>
             </div>
           )}
