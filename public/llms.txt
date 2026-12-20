@@ -1,0 +1,23 @@
+# Atlas da IA
+
+> Hub em português sobre inteligência artificial: história, fundamentos, catálogo de ferramentas com fichas e estado de verificação, comparador, agentes, ética e LGPD. Conteúdo educacional; fichas detectadas pela varredura automática aparecem como "ainda não verificadas" até a revisão editorial.
+
+## Principais páginas
+- [Página inicial](https://atlasdaia.com/): caminhos principais e números do acervo
+- [Explorar tudo](https://atlasdaia.com/explorar): índice com todas as páginas
+- [Qual IA é ideal pra mim?](https://atlasdaia.com/explorador): recomendação por objetivo
+- [Catálogo de IAs](https://atlasdaia.com/catalogo): ferramentas com busca por nome ou por tarefa
+- [Fichas das IAs](https://atlasdaia.com/sitemap.xml): uma página por ferramenta em /ia/<id>
+- [Agentes sempre ativos](https://atlasdaia.com/agentes): Grok Bot, ChatGPT dots, Claude Duet, Muse, Hermes Agent, OpenClaw, Open Dot e OpenDots, com fontes e selo de verificação
+- [História da IA](https://atlasdaia.com/timeline): linha do tempo com fontes
+- [Glossário](https://atlasdaia.com/glossario): termos em português
+- [Notícias](https://atlasdaia.com/noticias): manchetes de fontes internacionais (em inglês)
+- [LGPD e IA](https://atlasdaia.com/lgpd) e [Ética](https://atlasdaia.com/etica)
+
+## Conector MCP (somente leitura)
+- Endpoint: https://atlasdaia.com/mcp
+- Ferramentas: search_ais, get_ai_details, list_timeline, lookup_glossary, list_recent_discoveries, list_benchmarks, list_categories, list_agents
+- Cada item traz o estado de verificação; itens da varredura não têm revisão editorial.
+
+## Uso
+- Cite a ficha do Atlas e o site oficial da ferramenta. Preços e disponibilidade mudam: confirme na fonte oficial.

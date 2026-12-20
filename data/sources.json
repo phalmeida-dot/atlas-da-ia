@@ -1,0 +1,35 @@
+{
+  "description": "Fontes RSS oficiais usadas pelo workflow atualizar-dados.yml (sem LLM).",
+  "feeds": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "lang": "en"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "lang": "en"
+    },
+    {
+      "name": "MIT Technology Review AI",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "lang": "en"
+    },
+    {
+      "name": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "lang": "en"
+    },
+    {
+      "name": "Tecnoblog",
+      "url": "https://tecnoblog.net/feed/",
+      "lang": "pt-BR"
+    },
+    {
+      "name": "Canaltech",
+      "url": "https://canaltech.com.br/rss/",
+      "lang": "pt-BR"
+    }
+  ]
+}

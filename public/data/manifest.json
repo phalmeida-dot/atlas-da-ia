@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-20",
+  "generatedAt": "2026-12-20T22:33:47.084Z",
+  "source": "https://phalmeida-dot.github.io/atlas-da-ia/data/manifest.json",
+  "counts": {
+    "discoveredAis": 415,
+    "quarantinedAis": 186,
+    "discoveredEvents": 278,
+    "addedEventsFromDelta": 6,
+    "discoveredBenchmarks": 38,
+    "discoveredFundamentals": 228,
+    "newsItems": 80
+  },
+  "files": {
+    "discovered-ais.json": {
+      "sha256": "0884fefa52516aa97aff373971f8ca5533509f0caaf8690fb6a3f384e1e7cc7c",
+      "bytes": 718273,
+      "count": 415
+    },
+    "discovered-events.json": {
+      "sha256": "2b1b897f2db7fe9a647f6d1b41d48d997cae8e1fa1d9e826bbee0d0e784b2781",
+      "bytes": 274867,
+      "count": 278
+    },
+    "discovered-benchmarks.json": {
+      "sha256": "555a4c406b2ece7070c40828fae5fe97855e0910c11f2cc322e5faaba07f53b6",
+      "bytes": 11763,
+      "count": 38
+    },
+    "discovered-fundamentals.json": {
+      "sha256": "48be731272dc08f64c512dc182436707113c6b368916854c65e24f9394a0b514",
+      "bytes": 321011,
+      "count": 228
+    },
+    "news.json": {
+      "sha256": "81341e3a38f225010c675df8c2fbde16f193aebb4c69bbf607affcdb14d030d3",
+      "bytes": 48693,
+      "count": 80
+    }
+  }
+}

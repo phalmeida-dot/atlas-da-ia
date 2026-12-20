@@ -1,0 +1,470 @@
+@import "tailwindcss" source(none);
+@import "@fontsource-variable/outfit";
+@import "@fontsource-variable/figtree";
+@import "@fontsource-variable/jetbrains-mono";
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system definition.
+ *
+ * The @theme inline block maps CSS custom properties to Tailwind utility
+ * classes (e.g. --color-primary -> bg-primary, text-primary).
+ *
+ * The :root and .dark blocks define the actual color values using oklch.
+ * All colors MUST use oklch format.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root (light value) and .dark (dark value)
+ * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --font-display: "Outfit Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Figtree Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  /* Light mode — Neon Mint (fresco, alegre) */
+  --radius: 0.75rem;
+  --background: oklch(0.99 0.01 165);
+  --foreground: oklch(0.18 0.04 190);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.04 190);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.04 190);
+  --primary: oklch(0.72 0.16 170);
+  --primary-foreground: oklch(0.12 0.05 195);
+  --primary-glow: oklch(0.88 0.18 155);
+  --secondary: oklch(0.95 0.02 170);
+  --secondary-foreground: oklch(0.22 0.06 190);
+  --muted: oklch(0.95 0.02 170);
+  --muted-foreground: oklch(0.5 0.03 190);
+  --accent: oklch(0.92 0.06 165);
+  --accent-foreground: oklch(0.3 0.14 180);
+  --destructive: oklch(0.6 0.22 25);
+  --destructive-foreground: oklch(0.99 0 0);
+  --success: oklch(0.72 0.16 155);
+  --warning: oklch(0.78 0.16 80);
+  --info: oklch(0.65 0.16 230);
+  --border: oklch(0.9 0.02 170);
+  --input: oklch(0.9 0.02 170);
+  --ring: oklch(0.72 0.16 170);
+  --chart-1: oklch(0.72 0.16 170);
+  --chart-2: oklch(0.68 0.16 190);
+  --chart-3: oklch(0.75 0.18 145);
+  --chart-4: oklch(0.75 0.18 80);
+  --chart-5: oklch(0.65 0.22 25);
+  --sidebar: oklch(0.98 0.015 165);
+  --sidebar-foreground: oklch(0.25 0.04 190);
+  --sidebar-primary: oklch(0.72 0.16 170);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.93 0.04 170);
+  --sidebar-accent-foreground: oklch(0.3 0.14 180);
+  --sidebar-border: oklch(0.88 0.02 170);
+  --sidebar-ring: oklch(0.72 0.16 170);
+  --gradient-primary: linear-gradient(135deg, oklch(0.72 0.16 170), oklch(0.88 0.18 155));
+  --gradient-aurora: linear-gradient(135deg, oklch(0.72 0.16 170) 0%, oklch(0.6 0.15 190) 50%, oklch(0.55 0.14 220) 100%);
+  --gradient-surface: linear-gradient(180deg, oklch(0.99 0.01 165) 0%, oklch(0.95 0.03 170) 100%);
+  --shadow-elegant: 0 10px 40px -10px oklch(0.72 0.16 170 / 0.3);
+  --shadow-glow: 0 0 60px oklch(0.88 0.18 155 / 0.4);
+}
+
+.dark {
+  /* Dark mode — Neon Mint sobre navio profundo */
+  --background: oklch(0.16 0.04 230);
+  --foreground: oklch(0.96 0.02 170);
+  --card: oklch(0.22 0.05 200);
+  --card-foreground: oklch(0.96 0.02 170);
+  --popover: oklch(0.22 0.05 200);
+  --popover-foreground: oklch(0.96 0.02 170);
+  --primary: oklch(0.82 0.18 165);
+  --primary-foreground: oklch(0.14 0.05 220);
+  --primary-glow: oklch(0.92 0.2 155);
+  --secondary: oklch(0.28 0.06 190);
+  --secondary-foreground: oklch(0.96 0.02 170);
+  --muted: oklch(0.26 0.05 200);
+  --muted-foreground: oklch(0.72 0.04 175);
+  --accent: oklch(0.32 0.12 170);
+  --accent-foreground: oklch(0.92 0.1 155);
+  --destructive: oklch(0.65 0.22 25);
+  --destructive-foreground: oklch(0.98 0 0);
+  --success: oklch(0.7 0.18 155);
+  --warning: oklch(0.8 0.17 80);
+  --info: oklch(0.7 0.16 230);
+  --border: oklch(0.35 0.06 190 / 55%);
+  --input: oklch(0.35 0.06 190 / 60%);
+  --ring: oklch(0.82 0.18 165);
+  --chart-1: oklch(0.82 0.18 165);
+  --chart-2: oklch(0.72 0.16 195);
+  --chart-3: oklch(0.75 0.18 145);
+  --chart-4: oklch(0.78 0.18 80);
+  --chart-5: oklch(0.7 0.22 25);
+  --sidebar: oklch(0.14 0.04 225);
+  --sidebar-foreground: oklch(0.9 0.03 170);
+  --sidebar-primary: oklch(0.82 0.18 165);
+  --sidebar-primary-foreground: oklch(0.14 0.05 220);
+  --sidebar-accent: oklch(0.26 0.08 180);
+  --sidebar-accent-foreground: oklch(0.95 0.06 160);
+  --sidebar-border: oklch(0.3 0.06 200 / 60%);
+  --sidebar-ring: oklch(0.82 0.18 165);
+  --gradient-primary: linear-gradient(135deg, oklch(0.55 0.14 175), oklch(0.82 0.18 165));
+  --gradient-aurora: linear-gradient(135deg, oklch(0.35 0.14 175) 0%, oklch(0.4 0.12 200) 50%, oklch(0.45 0.14 220) 100%);
+  --gradient-surface: linear-gradient(180deg, oklch(0.16 0.04 230) 0%, oklch(0.22 0.06 200) 100%);
+  --shadow-elegant: 0 10px 40px -10px oklch(0.82 0.18 165 / 0.35);
+  --shadow-glow: 0 0 80px oklch(0.92 0.2 155 / 0.4);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  ::selection {
+    background: oklch(0.82 0.18 165 / 0.4);
+    color: var(--color-foreground);
+  }
+}
+
+@layer utilities {
+  .bg-gradient-primary { background: var(--gradient-primary); }
+  .bg-gradient-aurora { background: var(--gradient-aurora); }
+  .bg-gradient-surface { background: var(--gradient-surface); }
+  .shadow-elegant { box-shadow: var(--shadow-elegant); }
+  .shadow-glow { box-shadow: var(--shadow-glow); }
+  .text-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .grid-pattern {
+    background-image:
+      linear-gradient(oklch(0.55 0.22 275 / 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, oklch(0.55 0.22 275 / 0.07) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  .glass {
+    background: color-mix(in oklab, var(--color-card) 70%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+}
+
+/* ------------------------------------------------------------------
+ * Organic animated background — aurora blobs + subtle grid + noise
+ * Used by <AuroraBackground /> rendered globally behind the app.
+ * ------------------------------------------------------------------ */
+@keyframes aurora-drift-a {
+  0%   { transform: translate3d(-10%, -8%, 0) scale(1); }
+  50%  { transform: translate3d(15%, 12%, 0) scale(1.15); }
+  100% { transform: translate3d(-10%, -8%, 0) scale(1); }
+}
+@keyframes aurora-drift-b {
+  0%   { transform: translate3d(12%, -6%, 0) scale(1.1); }
+  50%  { transform: translate3d(-14%, 14%, 0) scale(0.95); }
+  100% { transform: translate3d(12%, -6%, 0) scale(1.1); }
+}
+@keyframes aurora-drift-c {
+  0%   { transform: translate3d(0%, 10%, 0) scale(1); }
+  50%  { transform: translate3d(-12%, -10%, 0) scale(1.2); }
+  100% { transform: translate3d(0%, 10%, 0) scale(1); }
+}
+
+.aurora-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.aurora-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(oklch(0.55 0.22 275 / 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, oklch(0.55 0.22 275 / 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+}
+.aurora-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.55;
+  will-change: transform;
+}
+.aurora-blob.a {
+  width: 48rem; height: 48rem;
+  left: -10rem; top: -12rem;
+  background: radial-gradient(circle at 30% 30%, oklch(0.68 0.2 280 / 0.9), transparent 65%);
+  animation: aurora-drift-a 22s ease-in-out infinite;
+}
+.aurora-blob.b {
+  width: 42rem; height: 42rem;
+  right: -8rem; top: 10%;
+  background: radial-gradient(circle at 70% 40%, oklch(0.6 0.2 220 / 0.75), transparent 65%);
+  animation: aurora-drift-b 28s ease-in-out infinite;
+}
+.aurora-blob.c {
+  width: 44rem; height: 44rem;
+  left: 25%; bottom: -14rem;
+  background: radial-gradient(circle at 50% 50%, oklch(0.65 0.18 320 / 0.7), transparent 65%);
+  animation: aurora-drift-c 32s ease-in-out infinite;
+}
+.aurora-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(oklch(0 0 0 / 0.5) 1px, transparent 1px);
+  background-size: 3px 3px;
+  opacity: 0.04;
+  mix-blend-mode: overlay;
+}
+
+.dark .aurora-blob { opacity: 0.45; }
+.dark .aurora-bg::after { opacity: 0.08; }
+
+/* Make sure app content stacks above the background */
+.app-shell { position: relative; z-index: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora-blob { animation: none !important; }
+}
+
+/* ------------------------------------------------------------------
+ * Camada de chips de IA flutuando — <AIFloatingBackground />
+ * Decorativa, atrás do conteúdo (z-index 0), acima da aurora.
+ * ------------------------------------------------------------------ */
+@keyframes ai-chip-drift {
+  0%   { transform: translate3d(-20vw, 0, 0); }
+  100% { transform: translate3d(120vw, 0, 0); }
+}
+@keyframes ai-chip-pulse {
+  0%, 100% { box-shadow: 0 8px 24px -8px color-mix(in oklab, var(--chip-color, #888) 35%, transparent); }
+  50%      { box-shadow: 0 14px 34px -8px color-mix(in oklab, var(--chip-color, #888) 55%, transparent); }
+}
+
+.ai-floating-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  mask-image: radial-gradient(ellipse at center, black 55%, transparent 95%);
+  -webkit-mask-image: radial-gradient(ellipse at center, black 55%, transparent 95%);
+  opacity: 0.55;
+}
+.dark .ai-floating-bg { opacity: 0.32; }
+
+.ai-chip-track {
+  position: absolute;
+  left: 0;
+  will-change: transform;
+  animation-name: ai-chip-drift;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.ai-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.85rem 0.4rem 0.4rem;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  color: var(--chip-color, var(--foreground));
+  background: color-mix(in oklab, var(--chip-color, #888) 14%, var(--card));
+  border: 1px solid color-mix(in oklab, var(--chip-color, #888) 35%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  animation: ai-chip-pulse 6s ease-in-out infinite;
+}
+.dark .ai-chip {
+  color: color-mix(in oklab, var(--chip-color, #888) 70%, white);
+  background: color-mix(in oklab, var(--chip-color, #888) 22%, oklch(0.18 0.05 275));
+}
+
+.ai-chip-avatar {
+  display: inline-grid;
+  place-items: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  background: color-mix(in oklab, var(--chip-color, #888) 90%, white);
+  color: white;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+}
+
+.ai-chip-name {
+  line-height: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-chip-track { animation: none !important; }
+  .ai-chip { animation: none !important; }
+}
+
+/* ------------------------------------------------------------------
+ * Modo Leve — desliga animações, blurs e camadas decorativas.
+ * Mantém o layout e todas as funcionalidades; só remove "enfeites"
+ * caros (aurora, chips flutuantes, backdrop-filter, transições longas).
+ * ------------------------------------------------------------------ */
+html.lite-mode .aurora-bg,
+html.lite-mode .ai-floating-bg {
+  display: none !important;
+}
+html.lite-mode *,
+html.lite-mode *::before,
+html.lite-mode *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.05s !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+html.lite-mode .glass,
+html.lite-mode header.sticky {
+  background: hsl(var(--background)) !important;
+}
+
+/* ------------------------------------------------------------------
+ * Otimizações de performance para telas pequenas (mobile/tablet).
+ * Backdrop-filter e box-shadow animados são os gargalos mais comuns
+ * em GPUs móveis — aqui removemos esses efeitos sem alterar o layout.
+ * ------------------------------------------------------------------ */
+@media (max-width: 768px) {
+  /* Aurora: reduz blur e desliga a terceira blob */
+  .aurora-blob { filter: blur(60px); opacity: 0.35; }
+  .aurora-blob.c { display: none; }
+  .aurora-bg::before { background-size: 80px 80px; }
+  .aurora-bg::after { display: none; }
+
+  /* Chips de IA: sem blur de fundo, sem pulso, sombra estática */
+  .ai-chip {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    animation: none;
+    box-shadow: 0 6px 18px -10px color-mix(in oklab, var(--chip-color, #888) 40%, transparent);
+  }
+  .ai-floating-bg { opacity: 0.35; }
+  .dark .ai-floating-bg { opacity: 0.22; }
+}
+
+/* ------------------------------------------------------------------
+ * Paletas de categoria — cores alegres aplicadas em cards/sidebar
+ * Cada utilitário define --cat-color usado pelos cards categóricos.
+ * ------------------------------------------------------------------ */
+.cat-violet  { --cat-color: #8b5cf6; }
+.cat-sky     { --cat-color: #0ea5e9; }
+.cat-emerald { --cat-color: #10b981; }
+.cat-amber   { --cat-color: #f59e0b; }
+.cat-rose    { --cat-color: #f43f5e; }
+.cat-fuchsia { --cat-color: #d946ef; }
+.cat-teal    { --cat-color: #14b8a6; }
+.cat-orange  { --cat-color: #f97316; }
+.cat-indigo  { --cat-color: #6366f1; }
+
+.cat-tile {
+  --cat-fg: var(--cat-color);
+  border-color: color-mix(in oklab, var(--cat-color) 35%, var(--border)) !important;
+  background:
+    linear-gradient(140deg,
+      color-mix(in oklab, var(--cat-color) 14%, var(--card)) 0%,
+      var(--card) 80%);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.cat-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px -16px color-mix(in oklab, var(--cat-color) 55%, transparent);
+  border-color: color-mix(in oklab, var(--cat-color) 75%, transparent) !important;
+}
+.cat-tile .cat-icon {
+  background: color-mix(in oklab, var(--cat-color) 90%, white);
+  color: white;
+  box-shadow: 0 8px 22px -8px color-mix(in oklab, var(--cat-color) 70%, transparent);
+}
+.cat-tile .cat-dot {
+  background: var(--cat-color);
+}
+
+/* ------------------------------------------------------------------
+ * Contraste no tema claro (A11Y-02): o verde da marca (--primary) tem
+ * contraste 2,3:1 sobre branco quando usado como cor de texto. Para texto,
+ * usamos um tom mais escuro do mesmo verde (≥ 4,5:1). Fundos, bordas e
+ * botões continuam com a cor original.
+ * ------------------------------------------------------------------ */
+:root:not(.dark) {
+  --primary-text: oklch(0.48 0.12 170);
+}
+:root:not(.dark) .text-primary,
+:root:not(.dark) .hover\:text-primary:hover {
+  color: var(--primary-text);
+}

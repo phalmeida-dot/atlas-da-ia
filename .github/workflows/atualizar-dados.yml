@@ -1,0 +1,32 @@
+name: Atualizar Dados (RSS Oficial)
+
+on:
+  schedule:
+    - cron: "0 10 * * 1" # Toda segunda-feira às 06h (Manaus)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.x
+      - name: Instalar dependências
+        run: bun install --frozen-lockfile
+      - name: Atualizar notícias de feeds oficiais e validar com Zod
+        run: bun run atualizar:noticias
+      - name: Abrir Pull Request revisável
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: dados/atualizacao-rss
+          commit-message: "dados: atualizar notícias via feeds RSS oficiais"
+          title: "Dados: atualização semanal de notícias (RSS oficial)"
+          body: "Atualização automática gerada exclusivamente a partir dos feeds oficiais listados em `data/sources.json`, validada com Zod."
+          delete-branch: true

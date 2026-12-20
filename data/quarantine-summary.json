@@ -1,0 +1,158 @@
+{
+  "auditedAt": "2026-12-20",
+  "originalCount": 601,
+  "keptCount": 415,
+  "quarantinedCount": 186,
+  "sampleQuarantined": [
+    {
+      "name": "Meta EIMU v11",
+      "company": "Meta",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "SciSpace v10",
+      "company": "SciSpace (antigo Typeset)",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Bolt.new v9",
+      "company": "StackBlitz",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Rewind AI Pro v5",
+      "company": "Rewind AI",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Parea AI v5",
+      "company": "Parea AI",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "MiniMax Video-04",
+      "company": "MiniMax",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Google Project Astra v13",
+      "company": "Google",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Microsoft Copilot for Power Apps v7",
+      "company": "Microsoft",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Notebook Pro X10",
+      "company": "Notebook Pro Team",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "MiniMax Video-05",
+      "company": "MiniMax",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Granola v10",
+      "company": "Granola AI",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Leya v9",
+      "company": "Leya AI",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "SciSpace v11",
+      "company": "SciSpace",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Parea AI v6",
+      "company": "Parea AI",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Bolt.new v3",
+      "company": "StackBlitz",
+      "reason": "incremental_version_clone"
+    },
+    {
+      "name": "Bolt.new v4",
+      "company": "StackBlitz",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Notebook Pro v2",
+      "company": "Notebook Pro AI",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Parea AI v2",
+      "company": "Parea",
+      "reason": "incremental_version_clone"
+    },
+    {
+      "name": "SciSpace v4",
+      "company": "SciSpace",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Leya v2",
+      "company": "Leya AI",
+      "reason": "incremental_version_clone"
+    },
+    {
+      "name": "Bolt DIY v3",
+      "company": "StackBlitz",
+      "reason": "incremental_version_clone"
+    },
+    {
+      "name": "Leya v3",
+      "company": "Leya AI",
+      "reason": "incremental_version_clone"
+    },
+    {
+      "name": "Granola v4",
+      "company": "Granola AI",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "SciSpace v5",
+      "company": "SciSpace",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Fish Speech v2",
+      "company": "Fish Audio",
+      "reason": "incremental_version_clone"
+    },
+    {
+      "name": "Notebook Pro X4",
+      "company": "Notebook Pro",
+      "reason": "incremental_version_clone"
+    },
+    {
+      "name": "Bolt.new v5",
+      "company": "StackBlitz",
+      "reason": "synthetic_version_pattern"
+    },
+    {
+      "name": "Notebook Pro X5",
+      "company": "Notebook Pro",
+      "reason": "incremental_version_clone"
+    },
+    {
+      "name": "Parea AI v3",
+      "company": "Parea AI",
+      "reason": "incremental_version_clone"
+    },
+    {
+      "name": "Leya v4",
+      "company": "Leya",
+      "reason": "synthetic_version_pattern"
+    }
+  ]
+}

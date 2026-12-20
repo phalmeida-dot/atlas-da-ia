@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Atlas da IA — Novidades do catálogo</title>
+    <link>https://atlasdaia.com/catalogo</link>
+    <atom:link href="https://atlasdaia.com/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Ferramentas de IA recém-detectadas e fichas com preço, plano gratuito e idade mínima conferidos na fonte oficial.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Sun, 20 Dec 2026 22:44:24 GMT</lastBuildDate>
+    <item>
+      <title>No catálogo: Reka Core (Reka AI)</title>
+      <link>https://atlasdaia.com/ia/reka-core</link>
+      <guid isPermaLink="false">detectada:reka-core</guid>
+      <pubDate>Thu, 17 Dec 2026 01:00:23 GMT</pubDate>
+      <description>Compreensão avançada de vídeo e áudio em tempo real.</description>
+    </item>
+    <item>
+      <title>No catálogo: Notebook Pro X (Google)</title>
+      <link>https://atlasdaia.com/ia/notebook-pro-x</link>
+      <guid isPermaLink="false">detectada:notebook-pro-x</guid>
+      <pubDate>Sat, 28 Nov 2026 01:00:20 GMT</pubDate>
+      <description>Análise e síntese de materiais de estudo.</description>
+    </item>
+    <item>
+      <title>No catálogo: Vanna (Vanna AI)</title>
+      <link>https://atlasdaia.com/ia/vanna-ai-framework</link>
+      <guid isPermaLink="false">detectada:vanna-ai-framework</guid>
+      <pubDate>Wed, 25 Nov 2026 01:00:16 GMT</pubDate>
+      <description>Interface de linguagem natural para bancos de dados SQL.</description>
+    </item>
+    <item>
+      <title>No catálogo: NotebookLM Business (Google)</title>
+      <link>https://atlasdaia.com/ia/notebook-lm-business</link>
+      <guid isPermaLink="false">detectada:notebook-lm-business</guid>
+      <pubDate>Tue, 24 Nov 2026 01:00:21 GMT</pubDate>
+      <description>Análise e síntese de documentos corporativos com privacidade.</description>
+    </item>
+    <item>
+      <title>No catálogo: NotebookLM (Google)</title>
+      <link>https://atlasdaia.com/ia/notebooklm-google</link>
+      <guid isPermaLink="false">detectada:notebooklm-google</guid>
+      <pubDate>Sun, 22 Nov 2026 01:00:22 GMT</pubDate>
+      <description>Análise de documentos e síntese de conhecimento.</description>
+    </item>
+    <item>
+      <title>No catálogo: Canva Magic Studio (Canva)</title>
+      <link>https://atlasdaia.com/ia/canva-magic-studio</link>
+      <guid isPermaLink="false">detectada:canva-magic-studio</guid>
+      <pubDate>Sun, 22 Nov 2026 01:00:22 GMT</pubDate>
+      <description>Design gráfico assistido por IA.</description>
+    </item>
+    <item>
+      <title>No catálogo: v0.dev (Vercel)</title>
+      <link>https://atlasdaia.com/ia/v0-dev-vercel</link>
+      <guid isPermaLink="false">detectada:v0-dev-vercel</guid>
+      <pubDate>Sun, 22 Nov 2026 01:00:22 GMT</pubDate>
+      <description>Geração de interfaces UI com IA.</description>
+    </item>
+    <item>
+      <title>No catálogo: Pax AI (Pax)</title>
+      <link>https://atlasdaia.com/ia/pax-ai-legal</link>
+      <guid isPermaLink="false">detectada:pax-ai-legal</guid>
+      <pubDate>Sat, 21 Nov 2026 01:00:21 GMT</pubDate>
+      <description>Pesquisa e análise de jurisprudência.</description>
+    </item>
+    <item>
+      <title>No catálogo: Transformers Library (Hugging Face)</title>
+      <link>https://atlasdaia.com/ia/hugging-face-transformers</link>
+      <guid isPermaLink="false">detectada:hugging-face-transformers</guid>
+      <pubDate>Sat, 21 Nov 2026 01:00:21 GMT</pubDate>
+      <description>Biblioteca para processamento de linguagem natural.</description>
+    </item>
+    <item>
+      <title>No catálogo: NotebookLM Audio Overviews (Google)</title>
+      <link>https://atlasdaia.com/ia/notebooklm-audio-overviews</link>
+      <guid isPermaLink="false">detectada:notebooklm-audio-overviews</guid>
+      <pubDate>Fri, 20 Nov 2026 01:00:10 GMT</pubDate>
+      <description>Transformação de documentos em discussões de áudio.</description>
+    </item>
+    <item>
+      <title>No catálogo: Recraft V3 (Recraft AI)</title>
+      <link>https://atlasdaia.com/ia/recraft-v3</link>
+      <guid isPermaLink="false">detectada:recraft-v3</guid>
+      <pubDate>Thu, 19 Nov 2026 01:00:23 GMT</pubDate>
+      <description>Design gráfico e ilustração vetorial.</description>
+    </item>
+    <item>
+      <title>No catálogo: Suno V3.5 (Suno AI)</title>
+      <link>https://atlasdaia.com/ia/sun-v3-5</link>
+      <guid isPermaLink="false">detectada:sun-v3-5</guid>
+      <pubDate>Thu, 19 Nov 2026 01:00:23 GMT</pubDate>
+      <description>Composição musical completa com vocais.</description>
+    </item>
+    <item>
+      <title>No catálogo: Parea AI (Parea)</title>
+      <link>https://atlasdaia.com/ia/parea-ai</link>
+      <guid isPermaLink="false">detectada:parea-ai</guid>
+      <pubDate>Wed, 18 Nov 2026 01:00:26 GMT</pubDate>
+      <description>Depuração e monitoramento de LLMs.</description>
+    </item>
+    <item>
+      <title>No catálogo: ElevenReader (ElevenLabs)</title>
+      <link>https://atlasdaia.com/ia/elevenlabs-reader</link>
+      <guid isPermaLink="false">detectada:elevenlabs-reader</guid>
+      <pubDate>Wed, 18 Nov 2026 01:00:26 GMT</pubDate>
+      <description>Conversão de texto em fala de alta fidelidade.</description>
+    </item>
+    <item>
+      <title>ChatGPT: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/chatgpt</link>
+      <guid isPermaLink="false">conferido:chatgpt:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Diálogo geral, redação, raciocínio, código. Conferido na fonte oficial: plano pago a partir de R$ 39,99/mês (Go); tem plano gratuito; idade mínima de 13 anos.</description>
+    </item>
+    <item>
+      <title>Claude: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/claude</link>
+      <guid isPermaLink="false">conferido:claude:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Raciocínio longo, análise de documentos, código. Conferido na fonte oficial: plano pago a partir de US$ 20/mês (Pro; US$ 17/mês no plano anual); tem plano gratuito; idade mínima de 18 anos.</description>
+    </item>
+    <item>
+      <title>Gemini: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/gemini</link>
+      <guid isPermaLink="false">conferido:gemini:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Multimodalidade nativa e integração Google. Conferido na fonte oficial: plano pago a partir de R$ 24,99/mês (Google AI Plus); tem plano gratuito; idade mínima de 13 anos.</description>
+    </item>
+    <item>
+      <title>Microsoft Copilot: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/copilot</link>
+      <guid isPermaLink="false">conferido:copilot:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Integração com Microsoft 365 e Windows. Conferido na fonte oficial: idade mínima de 13 anos.</description>
+    </item>
+    <item>
+      <title>Perplexity: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/perplexity</link>
+      <guid isPermaLink="false">conferido:perplexity:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Respostas com fontes citadas. Conferido na fonte oficial: idade mínima de 13 anos.</description>
+    </item>
+    <item>
+      <title>GitHub Copilot: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/github-copilot</link>
+      <guid isPermaLink="false">conferido:github-copilot:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Assistente de código no editor. Conferido na fonte oficial: plano pago a partir de US$ 10/mês (Pro); tem plano gratuito; idade mínima de 13 anos.</description>
+    </item>
+    <item>
+      <title>Cursor: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/cursor</link>
+      <guid isPermaLink="false">conferido:cursor:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>IDE com IA agente. Conferido na fonte oficial: plano pago a partir de US$ 8/mês (Plus); tem plano gratuito; idade mínima de 18 anos.</description>
+    </item>
+    <item>
+      <title>Midjourney: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/midjourney</link>
+      <guid isPermaLink="false">conferido:midjourney:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Imagens artísticas de alta qualidade. Conferido na fonte oficial: plano pago a partir de US$ 10/mês (Basic); idade mínima de 13 anos.</description>
+    </item>
+    <item>
+      <title>Runway: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/runway</link>
+      <guid isPermaLink="false">conferido:runway:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Suite criativa de vídeo com IA. Conferido na fonte oficial: plano pago a partir de US$ 15/mês (Standard; US$ 12/mês no plano anual); tem plano gratuito; idade mínima de 13 anos.</description>
+    </item>
+    <item>
+      <title>ElevenLabs: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/elevenlabs</link>
+      <guid isPermaLink="false">conferido:elevenlabs:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Síntese de voz realista e clonagem. Conferido na fonte oficial: plano pago a partir de US$ 6/mês (Starter); tem plano gratuito; idade mínima de 18 anos.</description>
+    </item>
+    <item>
+      <title>Suno: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/suno</link>
+      <guid isPermaLink="false">conferido:suno:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Geração de música completa. Conferido na fonte oficial: plano pago a partir de US$ 10/mês (Pro; US$ 8/mês no plano anual); tem plano gratuito; idade mínima de 13 anos.</description>
+    </item>
+    <item>
+      <title>Gemini Notebook (antigo NotebookLM): dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/notebooklm</link>
+      <guid isPermaLink="false">conferido:notebooklm:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Assistente baseado em seus próprios documentos. Conferido na fonte oficial: plano pago a partir de R$ 24,99/mês (Google AI Plus); tem plano gratuito.</description>
+    </item>
+    <item>
+      <title>Mistral / Le Chat: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/mistral</link>
+      <guid isPermaLink="false">conferido:mistral:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Modelos abertos europeus. Conferido na fonte oficial: plano pago a partir de US$ 14,99/mês (Pro); tem plano gratuito.</description>
+    </item>
+    <item>
+      <title>Hugging Face: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/huggingface</link>
+      <guid isPermaLink="false">conferido:huggingface:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Hub central de modelos e datasets. Conferido na fonte oficial: plano pago a partir de US$ 9/mês (PRO); idade mínima de 13 anos.</description>
+    </item>
+    <item>
+      <title>n8n: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/n8n</link>
+      <guid isPermaLink="false">conferido:n8n:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Automação visual com IA. Conferido na fonte oficial: plano pago a partir de € 20/mês (Starter, com cobrança anual).</description>
+    </item>
+    <item>
+      <title>v0: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/v0</link>
+      <guid isPermaLink="false">conferido:v0:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Geração de interfaces React. Conferido na fonte oficial: tem plano gratuito.</description>
+    </item>
+    <item>
+      <title>Lovable: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/lovable</link>
+      <guid isPermaLink="false">conferido:lovable:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Construção de apps web por chat. Conferido na fonte oficial: tem plano gratuito; idade mínima de 18 anos.</description>
+    </item>
+    <item>
+      <title>Leonardo.AI: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/leonardo</link>
+      <guid isPermaLink="false">conferido:leonardo:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Imagens com controle de estilo. Conferido na fonte oficial: tem plano gratuito.</description>
+    </item>
+    <item>
+      <title>Ideogram: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/ideogram</link>
+      <guid isPermaLink="false">conferido:ideogram:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Imagens com tipografia precisa. Conferido na fonte oficial: plano pago a partir de US$ 20/mês (Plus; US$ 15/mês no plano anual).</description>
+    </item>
+    <item>
+      <title>Krea: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/krea</link>
+      <guid isPermaLink="false">conferido:krea:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Geração e edição visual em tempo real. Conferido na fonte oficial: tem plano gratuito.</description>
+    </item>
+    <item>
+      <title>Pika: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/pika</link>
+      <guid isPermaLink="false">conferido:pika:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Vídeos curtos criativos com IA. Conferido na fonte oficial: plano pago a partir de US$ 10/mês (Starter; US$ 8/mês no plano anual); tem plano gratuito; idade mínima de 18 anos.</description>
+    </item>
+    <item>
+      <title>Luma Dream Machine: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/luma</link>
+      <guid isPermaLink="false">conferido:luma:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Vídeos cinematográficos com IA. Conferido na fonte oficial: plano pago a partir de US$ 30/mês (Plus; US$ 25/mês no plano anual); idade mínima de 18 anos.</description>
+    </item>
+    <item>
+      <title>Synthesia: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/synthesia</link>
+      <guid isPermaLink="false">conferido:synthesia:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Avatares de vídeo com IA para treinamentos. Conferido na fonte oficial: plano pago a partir de US$ 19/mês (Starter); tem plano gratuito.</description>
+    </item>
+    <item>
+      <title>HeyGen: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/heygen</link>
+      <guid isPermaLink="false">conferido:heygen:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Avatares e dublagem com IA. Conferido na fonte oficial: plano pago a partir de US$ 29/mês (Creator); tem plano gratuito; idade mínima de 18 anos.</description>
+    </item>
+    <item>
+      <title>Descript: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/descript</link>
+      <guid isPermaLink="false">conferido:descript:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Edição de áudio e vídeo via transcrição. Conferido na fonte oficial: plano pago a partir de US$ 24/mês (Hobbyist; US$ 16/mês no plano anual); tem plano gratuito; idade mínima de 13 anos.</description>
+    </item>
+    <item>
+      <title>Replit Agent: dados conferidos em 11/11/2026</title>
+      <link>https://atlasdaia.com/ia/replit-ai</link>
+      <guid isPermaLink="false">conferido:replit-ai:2026-11-11</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Agente de programação no navegador. Conferido na fonte oficial: plano pago a partir de US$ 20/mês (Core; US$ 18/mês no plano anual); idade mínima de 13 anos.</description>
+    </item>
+  </channel>
+</rss>

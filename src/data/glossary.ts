@@ -1,0 +1,46 @@
+export interface GlossaryTerm {
+  id: string;
+  term: string;
+  short: string;
+  long: string;
+  related: string[];
+  category: "modelo" | "treinamento" | "inferência" | "arquitetura" | "dados" | "produto";
+}
+
+export const glossary: GlossaryTerm[] = [
+  { id: "modelo", term: "Modelo", short: "Função estatística aprendida a partir de dados.", long: "Em IA, um modelo é um conjunto de parâmetros aprendidos que mapeiam entradas para saídas. LLMs são modelos com bilhões de parâmetros treinados em texto.", related: ["llm", "treinamento", "inferencia"], category: "modelo" },
+  { id: "llm", term: "LLM", short: "Large Language Model: modelo de linguagem de larga escala.", long: "Redes neurais (geralmente Transformers) treinadas em vastos corpora de texto para prever o próximo token. Base do ChatGPT, Claude, Gemini etc.", related: ["transformer", "token", "embedding"], category: "modelo" },
+  { id: "token", term: "Token", short: "Unidade que o modelo lê e gera.", long: "Tokens são pedaços de texto (palavras, subpalavras, símbolos) convertidos em números. O custo e a janela de contexto são contados em tokens.", related: ["embedding", "contexto"], category: "modelo" },
+  { id: "embedding", term: "Embedding", short: "Representação numérica densa de um conteúdo.", long: "Vetores que capturam significado. Permitem busca semântica, agrupamento e RAG.", related: ["rag", "token"], category: "modelo" },
+  { id: "fine-tuning", term: "Fine-tuning", short: "Ajuste fino de um modelo para uma tarefa específica.", long: "Treina o modelo um pouco mais, com dados específicos, para especializar comportamento ou estilo.", related: ["treinamento", "rlhf"], category: "treinamento" },
+  { id: "prompt", term: "Prompt", short: "Entrada de texto enviada ao modelo.", long: "Instrução, contexto e exemplos passados para guiar a saída. Prompt engineering é a arte de estruturar essa entrada.", related: ["contexto", "rag"], category: "produto" },
+  { id: "inferencia", term: "Inferência", short: "Execução do modelo já treinado.", long: "Etapa em que o modelo gera respostas. Tem custos de latência e infraestrutura distintos do treinamento.", related: ["latencia", "gpu"], category: "inferência" },
+  { id: "dataset", term: "Dataset", short: "Conjunto de dados usado para treinar/avaliar.", long: "Qualidade, diversidade e curadoria dos datasets determinam o desempenho e os vieses do modelo.", related: ["treinamento", "vies"], category: "dados" },
+  { id: "rlhf", term: "RLHF", short: "Reinforcement Learning from Human Feedback.", long: "Técnica que usa feedback humano para refinar respostas do modelo a preferências desejadas.", related: ["fine-tuning", "alinhamento"], category: "treinamento" },
+  { id: "transformer", term: "Transformer", short: "Arquitetura baseada em atenção.", long: "Arquitetura introduzida em 2017 que se tornou base dos LLMs e de modelos multimodais.", related: ["llm", "atencao"], category: "arquitetura" },
+  { id: "multimodal", term: "Multimodal", short: "Modelo que entende várias modalidades.", long: "Trabalha com texto, imagem, áudio e vídeo no mesmo modelo. Ex: GPT-4o, Gemini, Claude.", related: ["llm"], category: "modelo" },
+  { id: "agente", term: "Agente", short: "IA que age, usa ferramentas e decide próximos passos.", long: "Sistema que combina LLM, ferramentas externas e loops de decisão para executar tarefas.", related: ["llm", "automacao"], category: "produto" },
+  { id: "benchmark", term: "Benchmark", short: "Conjunto padrão para avaliar modelos.", long: "Ex.: MMLU, HumanEval, GPQA. Permitem comparar capacidades, com ressalvas.", related: ["avaliacao"], category: "dados" },
+  { id: "rag", term: "RAG", short: "Retrieval-Augmented Generation.", long: "Combina busca em uma base de conhecimento com geração de texto. Reduz alucinação e ancora respostas em fontes.", related: ["embedding", "prompt"], category: "produto" },
+  { id: "latencia", term: "Latência", short: "Tempo de resposta do modelo.", long: "Crítica em produtos em tempo real. Influencia escolha de modelo, infra e estratégia.", related: ["inferencia"], category: "inferência" },
+  { id: "contexto", term: "Janela de contexto", short: "Tokens que o modelo consegue 'enxergar' por vez.", long: "Define o tamanho do prompt + histórico que cabem em uma requisição. Janelas grandes (centenas de milhares) habilitam casos novos.", related: ["token", "prompt"], category: "modelo" },
+  { id: "alinhamento", term: "Alinhamento", short: "Tornar o modelo útil, honesto e seguro.", long: "Conjunto de técnicas (RLHF, constituições, red teaming) para que o modelo aja conforme valores e objetivos.", related: ["rlhf"], category: "treinamento" },
+  { id: "gpu", term: "GPU", short: "Hardware central de IA moderna.", long: "Aceleradores massivamente paralelos usados para treinar e servir modelos. Empresas como NVIDIA dominam.", related: ["inferencia", "treinamento"], category: "arquitetura" },
+  { id: "quantizacao", term: "Quantização", short: "Reduz precisão numérica do modelo.", long: "Permite rodar modelos maiores em hardware menor, com perda controlada de qualidade.", related: ["inferencia"], category: "inferência" },
+  { id: "avaliacao", term: "Avaliação", short: "Medir qualidade de um modelo.", long: "Combina benchmarks, testes humanos, métricas de tarefa e revisão qualitativa.", related: ["benchmark"], category: "dados" },
+  { id: "vies", term: "Viés", short: "Tendências sistemáticas presentes em dados/modelos.", long: "Pode amplificar discriminação ou erros. Mitigação envolve dados, treinamento e governança.", related: ["dataset", "alinhamento"], category: "dados" },
+  { id: "atencao", term: "Atenção", short: "Mecanismo que pondera relevância entre tokens.", long: "Base do Transformer: cada token decide o quanto 'olha' para outros tokens.", related: ["transformer"], category: "arquitetura" },
+  { id: "automacao", term: "Automação", short: "Uso de IA para executar tarefas repetitivas.", long: "De fluxos simples até agentes complexos com ferramentas.", related: ["agente"], category: "produto" },
+  { id: "lgpd", term: "LGPD", short: "Lei Geral de Proteção de Dados (Lei 13.709/2018).", long: "Lei brasileira que disciplina o tratamento de dados pessoais — inclusive por IA. Define princípios, bases legais, direitos do titular e sanções, fiscalizadas pela ANPD.", related: ["anpd", "dpo", "ripd"], category: "produto" },
+  { id: "anpd", term: "ANPD", short: "Autoridade Nacional de Proteção de Dados.", long: "Órgão federal responsável por fiscalizar e regulamentar a LGPD no Brasil.", related: ["lgpd"], category: "produto" },
+  { id: "dpo", term: "DPO / Encarregado", short: "Pessoa responsável pela proteção de dados na organização.", long: "Canal entre titulares, organização e ANPD. Obrigatório para muitas operações sob LGPD.", related: ["lgpd"], category: "produto" },
+  { id: "ripd", term: "RIPD", short: "Relatório de Impacto à Proteção de Dados.", long: "Documento que avalia riscos de tratamentos com alto risco — recomendado para sistemas de IA que afetam direitos.", related: ["lgpd"], category: "produto" },
+  { id: "dado-sensivel", term: "Dado pessoal sensível", short: "Categoria especial com proteção reforçada na LGPD.", long: "Inclui saúde, biometria, genético, orientação sexual, religião, opinião política e origem racial. Exige base legal específica.", related: ["lgpd"], category: "dados" },
+  { id: "anonimizacao", term: "Anonimização", short: "Processo que impede identificar o titular.", long: "Dado anonimizado sai do escopo da LGPD, desde que irreversível com meios técnicos razoáveis.", related: ["lgpd", "dataset"], category: "dados" },
+  { id: "pseudonimizacao", term: "Pseudonimização", short: "Substitui identificadores por chaves reversíveis.", long: "Reduz risco mas ainda é dado pessoal. Útil em pipelines de IA.", related: ["lgpd"], category: "dados" },
+  { id: "generativa", term: "IA Generativa", short: "Cria conteúdo novo a partir de prompts.", long: "LLMs, modelos de difusão e similares que geram texto, imagem, áudio, vídeo ou código.", related: ["llm"], category: "modelo" },
+  { id: "preditiva", term: "IA Preditiva", short: "Estima eventos ou valores futuros.", long: "Modelos como regressão, árvores e redes treinados em dados históricos para previsão e classificação.", related: ["modelo"], category: "modelo" },
+  { id: "discriminativa", term: "IA Discriminativa", short: "Classifica entradas em categorias.", long: "Diferente de generativa, foca em separar classes. Visão, NLP e antifraude usam fortemente.", related: ["modelo"], category: "modelo" },
+  { id: "agente-ia", term: "Agentic AI", short: "IA que decide e executa ações com ferramentas.", long: "Combina LLM, planejamento e tools para autonomia. Ex.: Manus, Cursor Agent, Devin.", related: ["agente"], category: "produto" },
+  { id: "rlhf2", term: "PII", short: "Personally Identifiable Information.", long: "Qualquer dado que permita identificar uma pessoa — central na LGPD e em filtros de prompts para LLMs.", related: ["lgpd", "vies"], category: "dados" },
+];
