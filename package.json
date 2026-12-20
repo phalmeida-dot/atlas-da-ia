@@ -10,7 +10,7 @@
   "scripts": {
     "dev": "vite dev",
     "build": "bun scripts/validar-dados.ts && bun scripts/generate-feed.ts && vite build",
-    "build:pages": "VITE_BASE_PATH=/atlas-da-ia/ bun run build && cp dist/client/index.html dist/client/404.html",
+    "build:pages": "VITE_BASE_PATH=/atlas-da-ia/ bun run build && node scripts/prerender-rotas.mjs && cp dist/client/index.html dist/client/404.html",
     "start:local": "node scripts/servir-local.mjs",
     "android:apk": "VITE_BASE_PATH=/ bun run build && bunx cap sync android && cd android && ./gradlew assembleDebug",
     "desktop:pack": "VITE_BASE_PATH=/ bun run build && electron-builder --linux AppImage --win portable --publish never",
