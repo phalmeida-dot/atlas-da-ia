@@ -13,7 +13,7 @@
     "build:pages": "VITE_BASE_PATH=/atlas-da-ia/ bun run build && cp dist/client/index.html dist/client/404.html",
     "start:local": "node scripts/servir-local.mjs",
     "android:apk": "VITE_BASE_PATH=/ bun run build && bunx cap sync android && cd android && ./gradlew assembleDebug",
-    "desktop:pack": "VITE_BASE_PATH=/ bun run build && electron-builder --linux AppImage --win portable",
+    "desktop:pack": "VITE_BASE_PATH=/ bun run build && electron-builder --linux AppImage --win portable --publish never",
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write .",
