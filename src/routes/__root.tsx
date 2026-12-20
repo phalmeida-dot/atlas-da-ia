@@ -8,6 +8,7 @@ import {
 import { QueryClientProvider, type QueryClient } from "@tanstack/react-query";
 import { Toaster } from "sonner";
 import { AppStoreProvider } from "@/lib/app-store";
+import { ThemeProvider } from "@/lib/theme";
 import { I18nProvider } from "@/lib/i18n/context";
 import { SidebarProvider } from "@/components/ui/sidebar";
 import { AppSidebar } from "@/components/AppSidebar";
@@ -93,6 +94,7 @@ function RootLayout() {
 
   return (
     <QueryClientProvider client={queryClient}>
+      <ThemeProvider>
       <AppStoreProvider>
         <I18nProvider>
           <SidebarProvider>
@@ -113,6 +115,7 @@ function RootLayout() {
           </SidebarProvider>
         </I18nProvider>
       </AppStoreProvider>
+      </ThemeProvider>
     </QueryClientProvider>
   );
 }

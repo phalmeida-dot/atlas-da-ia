@@ -1,7 +1,7 @@
 import {
   Home, Clock, BookOpen, Briefcase, Cpu, Library, GitCompare, Compass, GraduationCap,
   FlaskConical, Scale, BookA, Network, ShieldCheck, Layers, BarChart3, Award,
-  Terminal, Brain, Newspaper, Map as MapIcon, Bot,
+  Terminal, Brain, Newspaper, Youtube, Map as MapIcon, Bot,
   FileText, Lock, type LucideIcon,
 } from "lucide-react";
 
@@ -44,6 +44,7 @@ export const siteNav: NavSection[] = [
       { title: "Benchmarks & custos", url: "/benchmarks", icon: BarChart3, desc: "Desempenho, contexto e preços de modelos." },
       { title: "História da IA", url: "/timeline", icon: Clock, desc: "Linha do tempo de 1950 até 2026." },
       { title: "Notícias", url: "/noticias", icon: Newspaper, desc: "Manchetes de feeds oficiais verificados." },
+      { title: "Vídeos", url: "/videos", icon: Youtube, desc: "Player integrado com vídeos de canais de IA." },
     ],
   },
   {

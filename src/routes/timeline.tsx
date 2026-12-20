@@ -8,6 +8,13 @@ import { catalog } from "@/data/catalog";
 import { aiDates } from "@/data/aiDates";
 import { Link } from "@tanstack/react-router";
 
+/** Caminhos locais começam em "/"; no GitHub Pages o app fica em /atlas-da-ia/. */
+function assetUrl(src: string): string {
+  if (!src.startsWith("/") || src.startsWith("//")) return src;
+  const base = import.meta.env.BASE_URL || "/";
+  return (base.endsWith("/") ? base : base + "/") + src.slice(1);
+}
+
 export const Route = createFileRoute("/timeline")({
   head: () => ({
     meta: [
@@ -258,7 +265,7 @@ function Page() {
                     <figure className="flex w-full shrink-0 flex-col gap-1 sm:w-52">
                       <div className="relative flex h-40 w-full items-center justify-center overflow-hidden rounded-lg border border-border bg-gradient-to-br from-muted/60 to-muted/20 sm:h-32">
                         <img
-                          src={t.image}
+                          src={assetUrl(t.image)}
                           alt={t.imageAlt ?? t.title}
                           loading="lazy"
                           className="max-h-full max-w-full object-contain p-2"

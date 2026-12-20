@@ -34,6 +34,7 @@ import { Route as TimelineRouteImport } from './routes/timeline'
 import { Route as TiposRouteImport } from './routes/tipos'
 import { Route as TrilhasRouteImport } from './routes/trilhas'
 import { Route as UsoRouteImport } from './routes/uso'
+import { Route as VideosRouteImport } from './routes/videos'
 import { Route as CompararParRouteImport } from './routes/comparar.$par'
 import { Route as IaSlugRouteImport } from './routes/ia.$slug'
 
@@ -162,6 +163,11 @@ const UsoRoute = UsoRouteImport.update({
   path: '/uso',
   getParentRoute: () => rootRouteImport,
 } as any)
+const VideosRoute = VideosRouteImport.update({
+  id: '/videos',
+  path: '/videos',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CompararParRoute = CompararParRouteImport.update({
   id: '/comparar/$par',
   path: '/comparar/$par',
@@ -199,6 +205,7 @@ export interface FileRoutesByFullPath {
   '/tipos': typeof TiposRoute
   '/trilhas': typeof TrilhasRoute
   '/uso': typeof UsoRoute
+  '/videos': typeof VideosRoute
   '/comparar/$par': typeof CompararParRoute
   '/ia/$slug': typeof IaSlugRoute
 }
@@ -228,6 +235,7 @@ export interface FileRoutesByTo {
   '/tipos': typeof TiposRoute
   '/trilhas': typeof TrilhasRoute
   '/uso': typeof UsoRoute
+  '/videos': typeof VideosRoute
   '/comparar/$par': typeof CompararParRoute
   '/ia/$slug': typeof IaSlugRoute
 }
@@ -258,6 +266,7 @@ export interface FileRoutesById {
   '/tipos': typeof TiposRoute
   '/trilhas': typeof TrilhasRoute
   '/uso': typeof UsoRoute
+  '/videos': typeof VideosRoute
   '/comparar/$par': typeof CompararParRoute
   '/ia/$slug': typeof IaSlugRoute
 }
@@ -289,6 +298,7 @@ export interface FileRouteTypes {
     | '/tipos'
     | '/trilhas'
     | '/uso'
+    | '/videos'
     | '/comparar/$par'
     | '/ia/$slug'
   fileRoutesByTo: FileRoutesByTo
@@ -318,6 +328,7 @@ export interface FileRouteTypes {
     | '/tipos'
     | '/trilhas'
     | '/uso'
+    | '/videos'
     | '/comparar/$par'
     | '/ia/$slug'
   id:
@@ -347,6 +358,7 @@ export interface FileRouteTypes {
     | '/tipos'
     | '/trilhas'
     | '/uso'
+    | '/videos'
     | '/comparar/$par'
     | '/ia/$slug'
   fileRoutesById: FileRoutesById
@@ -377,6 +389,7 @@ export interface RootRouteChildren {
   TiposRoute: typeof TiposRoute
   TrilhasRoute: typeof TrilhasRoute
   UsoRoute: typeof UsoRoute
+  VideosRoute: typeof VideosRoute
   CompararParRoute: typeof CompararParRoute
   IaSlugRoute: typeof IaSlugRoute
 }
@@ -558,6 +571,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UsoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/videos': {
+      id: '/videos'
+      path: '/videos'
+      fullPath: '/videos'
+      preLoaderRoute: typeof VideosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/comparar/$par': {
       id: '/comparar/$par'
       path: '/comparar/$par'
@@ -601,6 +621,7 @@ const rootRouteChildren: RootRouteChildren = {
   TiposRoute: TiposRoute,
   TrilhasRoute: TrilhasRoute,
   UsoRoute: UsoRoute,
+  VideosRoute: VideosRoute,
   CompararParRoute: CompararParRoute,
   IaSlugRoute: IaSlugRoute,
 }

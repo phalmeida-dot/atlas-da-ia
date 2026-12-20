@@ -184,6 +184,7 @@ function Page() {
             </label>
             <label className="flex items-center gap-2"><input type="checkbox" checked={onlyOpen} onChange={(e) => setOnlyOpen(e.target.checked)} /> <T>Open-source</T></label>
             <label className="flex items-center gap-2"><input type="checkbox" checked={onlyFav} onChange={(e) => setOnlyFav(e.target.checked)} /> <T>Favoritos</T></label>
+            <button type="button" data-testid="toggle-curado" aria-pressed={includeDiscovered} onClick={() => setIncludeDiscovered(!includeDiscovered)} className={includeDiscovered ? "inline-flex items-center gap-1.5 rounded-lg border border-primary bg-primary/10 px-3 py-1.5 text-xs font-medium text-primary transition-colors" : "inline-flex items-center gap-1.5 rounded-lg border border-border bg-card px-3 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground"}>{includeDiscovered ? "Curado + Descobertas" : "Só Curado (verificado)"}</button>
             {(cat || focus || company || price !== "any" || accessType !== "any" || onlyOpen || onlyFav || q || verified !== "any") && (
               <button
                 onClick={() => { setCat(null); setFocus(null); setCompany(null); setPrice("any"); setAccessType("any"); setOnlyOpen(false); setOnlyFav(false); setQ(""); setVerified("any"); }}
